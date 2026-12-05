@@ -128,6 +128,23 @@ Pay per result: **$1.50 per 1,000 products** saved. One full list (100 products)
 - **No product details** (bullet points, description, seller, variations). This covers the ranked lists only.
 - The data is public product listing data. Follow Amazon's terms and the law that applies to you.
 
+## More scrapers
+
+Related scrapers by the same author (pay per result, run on your own Apify account):
+
+- [Amazon Scraper & API - Search Results, Prices, ASINs, Ranks](https://apify.com/rel8ble/amazon-search-scraper) ([Python/Node examples](https://github.com/Rel8ble/amazon-search-scraper-python))
+- [eBay Scraper & API - Search Listings, Prices & Sellers](https://apify.com/rel8ble/ebay-search-scraper) ([Python/Node examples](https://github.com/Rel8ble/ebay-scraper-python))
+- [AliExpress Scraper - Product Search, Prices & Orders Sold](https://apify.com/rel8ble/aliexpress-search-scraper) ([Python/Node examples](https://github.com/Rel8ble/aliexpress-scraper-python))
+- [Alibaba Top Ranking Scraper - Best Sellers & Trending](https://apify.com/rel8ble/alibaba-top-ranking-scraper) ([Python/Node examples](https://github.com/Rel8ble/alibaba-top-ranking-scraper-python))
+- [Alibaba Wholesale Scraper - Ready to Ship, MOQ & Price Tiers](https://apify.com/rel8ble/alibaba-wholesale-scraper) ([Python/Node examples](https://github.com/Rel8ble/alibaba-wholesale-scraper-python))
+- [Vinted Scraper & API - Listings, Prices, Brands, 23 Markets](https://apify.com/rel8ble/vinted-search-scraper) ([Python/Node examples](https://github.com/Rel8ble/vinted-scraper-python))
+- [Sephora Scraper & API - Products, Prices, Shades & Stock](https://apify.com/rel8ble/sephora-products-scraper) ([Python/Node examples](https://github.com/Rel8ble/sephora-scraper-python))
+- [Shopify Scraper & API - Store Products, Prices, Variants](https://apify.com/rel8ble/shopify-store-products-scraper)
+- [Google Trends Scraper & API - Interest, Related Queries](https://apify.com/rel8ble/google-trends-scraper) ([Python/Node examples](https://github.com/Rel8ble/google-trends-api-python))
+- [DHgate Scraper & API - Wholesale Products, Prices, MOQ](https://apify.com/rel8ble/dhgate-scraper) ([Python/Node examples](https://github.com/Rel8ble/dhgate-scraper-python))
+
+All 160+ scrapers: [apify.com/rel8ble](https://apify.com/rel8ble) and the [rel8ble catalog](https://github.com/Rel8ble/rel8ble-scrapers-mcp).
+
 ## Links
 
 - Actor on the Apify Store: https://apify.com/rel8ble/amazon-bestsellers-scraper
