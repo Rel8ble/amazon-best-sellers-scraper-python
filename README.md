@@ -11,7 +11,7 @@ The actor reads the data Amazon already sends with the list page over plain HTTP
 ## Quick start (Python)
 
 ```bash
-pip install apify-client
+pip install "apify-client>=3"
 ```
 
 ```python
@@ -28,7 +28,7 @@ run = client.actor("rel8ble/amazon-bestsellers-scraper").call(run_input={
     "includeSubcategories": False,   # True adds every child category's own top 100
 })
 
-for p in client.dataset(run["defaultDatasetId"]).iterate_items():
+for p in client.dataset(run.default_dataset_id).iterate_items():
     print(p["rank"], p["asin"], p["price"], p["currency"], p["title"][:60])
 ```
 

@@ -40,7 +40,7 @@ run = client.actor("rel8ble/amazon-bestsellers-scraper").call(run_input={
     "maxItemsPerList": MAX_ITEMS,
     "includeSubcategories": SUBCATEGORIES,
 })
-products = list(client.dataset(run["defaultDatasetId"]).iterate_items())
+products = list(client.dataset(run.default_dataset_id).iterate_items())
 
 COLS = ["marketplace", "listType", "listName", "categoryPath", "rank", "asin", "title", "price",
         "currency", "rating", "ratingsCount", "url", "scrapedAt"]
