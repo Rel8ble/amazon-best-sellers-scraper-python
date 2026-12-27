@@ -2,7 +2,7 @@
 
 A short tutorial for pulling **Amazon Best Sellers and New Releases lists** in Python with the [Amazon Best Sellers Scraper](https://apify.com/rel8ble/amazon-bestsellers-scraper) actor on Apify. Give it a Best Sellers or New Releases URL from amazon.com, amazon.co.uk, amazon.de, amazon.co.jp, amazon.in or another marketplace and get the full top 100 as JSON: rank, ASIN, title, price, currency, star rating, number of ratings, image and product URL, plus the list name and category path. Amazon has no public API for these lists; this is a working stand-in for product research, rank tracking and new-product monitoring.
 
-> Disclosure: I built this actor; it's a paid tool on Apify ($1.50 per 1,000 products). The code in this repo is MIT-licensed.
+> Disclosure: I built this actor; it's a paid tool on Apify ($0.50 per 1,000 products). The code in this repo is MIT-licensed.
 
 ## How it works
 
